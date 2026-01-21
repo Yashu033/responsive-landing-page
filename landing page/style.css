@@ -1,0 +1,166 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+#navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(10px);
+    transition: background-color 0.3s ease;
+    z-index: 1000;
+}
+
+#navbar.scrolled {
+    background-color: rgba(0, 0, 0, 0.9);
+}
+
+#navbar.home {
+    background-color: rgba(0, 123, 255, 0.9); /* Blue for home */
+}
+
+#navbar.about {
+    background-color: rgba(40, 167, 69, 0.9); /* Green for about */
+}
+
+#navbar.services {
+    background-color: rgba(220, 53, 69, 0.9); /* Red for services */
+}
+
+#navbar.contact {
+    background-color: rgba(255, 193, 7, 0.9); /* Yellow for contact */
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+}
+
+#navbar.scrolled .logo {
+    color: #fff;
+}
+
+#navbar.home .logo,
+#navbar.about .logo,
+#navbar.services .logo {
+    color: #fff;
+}
+
+#navbar.contact .logo {
+    color: #000;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu li {
+    margin-left: 2rem;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+#navbar.scrolled .nav-menu a {
+    color: #fff;
+}
+
+#navbar.home .nav-menu a,
+#navbar.about .nav-menu a,
+#navbar.services .nav-menu a {
+    color: #fff;
+}
+
+#navbar.contact .nav-menu a {
+    color: #000;
+}
+
+.nav-menu a:hover {
+    color: #007bff;
+}
+
+.nav-menu li:nth-child(1) a:hover {
+    color: #007bff; /* Blue for Home */
+}
+
+.nav-menu li:nth-child(2) a:hover {
+    color: #28a745; /* Green for About */
+}
+
+.nav-menu li:nth-child(3) a:hover {
+    color: #dc3545; /* Red for Services */
+}
+
+.nav-menu li:nth-child(4) a:hover {
+    color: #ffc107; /* Yellow for Contact */
+}
+
+#navbar.scrolled .nav-menu a:hover {
+    color: #ffcc00;
+}
+
+#navbar.scrolled .nav-menu li:nth-child(1) a:hover {
+    color: #00d4ff; /* Light blue for Home when scrolled */
+}
+
+#navbar.scrolled .nav-menu li:nth-child(2) a:hover {
+    color: #00ff88; /* Light green for About when scrolled */
+}
+
+#navbar.scrolled .nav-menu li:nth-child(3) a:hover {
+    color: #ff6b6b; /* Light red for Services when scrolled */
+}
+
+#navbar.scrolled .nav-menu li:nth-child(4) a:hover {
+    color: #ffd700; /* Gold for Contact when scrolled */
+}
+
+.section {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    text-align: center;
+}
+
+#home {
+    background-color: #007bff;
+    color: white;
+}
+
+#about {
+    background-color: #28a745;
+    color: white;
+}
+
+#services {
+    background-color: #dc3545;
+    color: white;
+}
+
+#contact {
+    background-color: #ffc107;
+    color: black;
+}
